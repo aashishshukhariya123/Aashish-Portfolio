@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/aashishshukhariya123/Aashish-Portfolio.git/static/css/main.c117d521.css",
+    "main.js": "/aashishshukhariya123/Aashish-Portfolio.git/static/js/main.14045840.js",
+    "index.html": "/aashishshukhariya123/Aashish-Portfolio.git/index.html",
+    "main.c117d521.css.map": "/aashishshukhariya123/Aashish-Portfolio.git/static/css/main.c117d521.css.map",
+    "main.14045840.js.map": "/aashishshukhariya123/Aashish-Portfolio.git/static/js/main.14045840.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c117d521.css",
+    "static/js/main.14045840.js"
+  ]
+}
